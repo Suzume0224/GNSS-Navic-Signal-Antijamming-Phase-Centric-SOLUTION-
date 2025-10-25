@@ -1,0 +1,55 @@
+============================================================
+ PHASE-COHERENCE ANTI-JAMMING SYSTEM: TECHNICAL REPORT
+============================================================
+
+DATASET INFORMATION
+-------------------
+Source: GNSS_raw_train.csv
+Jamming Ratio: 59.57%
+
+PHASE-COHERENCE METHOD PERFORMANCE
+-----------------------------------
+Accuracy:       39.33%
+Precision:      45.61%
+Recall:         9.53%
+F1-Score:       0.1577
+MCC:            -0.1073
+
+SIGNAL QUALITY METRICS
+----------------------
+SNR Original:    -4.59 dB
+SNR Recovered:   -2.04 dB
+SNR Improvement: 2.55 dB
+
+GNSS-SPECIFIC METRICS
+---------------------
+Bit Error Rate:  8.36e-02
+Position RMSE:   2.32 meters
+Loss-of-Lock:    59.6%
+Avg Lock Time:   2.06 seconds
+
+BASELINE COMPARISON
+-------------------
+Method               |   Accuracy |   F1-Score
+--------------------------------------------------
+Phase-Coherence      |     39.33% |     0.1577
+Energy-Only          |     45.25% |     0.2404
+Spectral-Only        |     52.26% |     0.5082
+Amplitude-Threshold  |     40.43% |     0.0001
+
+ABLATION STUDY
+--------------
+PLV_Only            : Acc=40.43%, F1=0.0000
+TPA_Only            : Acc=40.43%, F1=0.0000
+ITC_Only            : Acc=39.16%, F1=0.1738
+PDI_Only            : Acc=39.74%, F1=0.1985
+PLV_TPA             : Acc=40.43%, F1=0.0000
+All_Features        : Acc=39.29%, F1=0.1565
+
+JAMMING TYPES DETECTED
+----------------------
+swept frequency: 65 segments
+
+============================================================
+Report generated: 13-Oct-2025 12:25:27
+============================================================
